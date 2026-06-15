@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
@@ -101,3 +102,6 @@ Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
 # PaceVerse
 for organization 
 >>>>>>> 59e2f6ca3ef2400e46c72ad911b28ffec96de1e7
+=======
+# PaceVerse-backend
+>>>>>>> 64881fff665f426eed6ff3fa938d67a73d46ec0d
