@@ -1,0 +1,15 @@
+id,type,name,description,icon,category,requirement,metric,rarity,xp_reward
+85503d52-f200-455d-a7bc-5a93ce0083e1,ENROLLED_STARTER,Enrolled Starter,Enrolled in your first course,🎓,LEARNING,Enroll in 1 course,1,COMMON,50
+42e2a4c3-da52-41b8-894f-8ff034af9de0,COURSE_COMPLETER,Course Completer,Completed your first course,✅,LEARNING,Complete 1 course,1,COMMON,100
+8e927a47-cf57-45ca-9a10-fe2007bec815,FAST_LEARNER,Fast Learner,Completed 5 courses,⚡,LEARNING,Complete 5 courses,5,RARE,500
+313b5342-acde-4b5b-95d8-c2307aaef181,COURSE_CREATOR,Course Creator,Published your first course,📚,TEACHING,Publish 1 course,1,UNCOMMON,200
+156c2f3a-7f28-4c55-8c4c-a51579141272,MENTOR_BRONZE,Bronze Mentor,Completed 10 mentoring sessions,🥉,MENTORING,Complete 10 sessions,10,UNCOMMON,300
+c8d11fe2-6bf7-47a9-9d7c-406231535e1e,MENTOR_SILVER,Silver Mentor,Completed 50 mentoring sessions,🥈,MENTORING,Complete 50 sessions,50,RARE,750
+77af1ef7-4787-48fa-9efa-90a150561e07,MENTOR_GOLD,Gold Mentor,Completed 100 mentoring sessions,🥇,MENTORING,Complete 100 sessions,100,EPIC,1500
+aa786c86-aff4-4790-95bc-ea296f74796d,FOLLOWER_BRONZE,Bronze Influencer,Gained 100 followers,👥,SOCIAL,Get 100 followers,100,RARE,400
+12ab5473-364a-4c43-a175-a0a68de22187,FIRST_POST,First Post,Created your first post,📝,SOCIAL,Create 1 post,1,COMMON,50
+cfd0d675-1357-481e-9f09-2f179c57861f,COMMUNITY_HELPER,Community Helper,Sent 50 forum messages,💬,SOCIAL,Send 50 forum messages,50,UNCOMMON,250
+c7392e06-8e06-4cdb-abbe-a4fb2d687cea,TOP_RATED,Top Rated,Achieved average rating above 4.5,⭐,QUALITY,Average rating ≥ 4.5,45,EPIC,1000
+c6a2d4a5-4b77-4185-a6a2-332dde4dba60,FIVE_STAR,Five Star,Received a perfect 5.0 rating,🌟,QUALITY,Get a 5.0 rating,50,RARE,500
+14242389-c851-47bd-9308-7808c25f43b0,EARLY_ADOPTER,Early Adopter,Joined within the first year,🚀,SPECIAL,Account created before 2024,1,LEGENDARY,2000
+a36c538f-6758-431f-9f4a-12d4e3614483,STREAK_7,Week Warrior,Active for 7 consecutive days,🔥,ENGAGEMENT,7 day activity streak,7,UNCOMMON,150

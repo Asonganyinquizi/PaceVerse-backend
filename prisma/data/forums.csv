@@ -1,0 +1,4 @@
+id,name,description,admin_id,created_at
+ee814595-6d87-43aa-b869-c4eb2fed6eb3,Machine Learning Community,"Discuss ML algorithms, models, and applications",52a089e2-12db-49f6-99bf-0478ead0f5de,2023-03-01 10:00:00
+b02d744f-7a08-4680-890c-0f011c3a4440,Web Development Hub,Share knowledge about web technologies and frameworks,52a089e2-12db-49f6-99bf-0478ead0f5de,2023-03-01 10:00:00
+3ea4e974-38ca-4289-ba14-0d83781bc501,Python Learners,A community for Python enthusiasts at all levels,52a089e2-12db-49f6-99bf-0478ead0f5de,2023-03-01 10:00:00

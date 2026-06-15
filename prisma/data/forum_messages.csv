@@ -1,0 +1,220 @@
+id,forum_id,author_id,content,created_at
+48d57a95-d475-4bea-8ae3-84a6230dbfc1,ee814595-6d87-43aa-b869-c4eb2fed6eb3,2951dd45-24b2-4b53-ba49-ce2fb0a51351,Has anyone tried fine-tuning BERT for classification tasks?,2024-07-19 11:02:57
+fb88ea08-7203-46af-844d-0ae1fb2af97e,ee814595-6d87-43aa-b869-c4eb2fed6eb3,ad385d7a-6475-4d77-919a-a61cde3c02a0,What's the best approach for handling imbalanced datasets in ML?,2023-07-23 01:30:33
+e2ccd0de-212e-46aa-8219-09e8db57afc0,ee814595-6d87-43aa-b869-c4eb2fed6eb3,40bf57d6-2e2e-4563-97d2-0aa33a68642f,"I just implemented a CNN from scratch, happy to share my code!",2023-06-28 22:49:23
+a33d34c3-4dec-421f-bd79-bb5973fdc454,ee814595-6d87-43aa-b869-c4eb2fed6eb3,2c17528c-5ee4-4af1-97ad-3d9e8c5ccae7,Can someone explain the difference between L1 and L2 regularization?,2024-02-20 02:15:35
+0e23d637-6545-4852-b13e-fb64ddacfc38,ee814595-6d87-43aa-b869-c4eb2fed6eb3,43a3c682-f854-413d-a0c7-30befed464df,Looking for study partners for the ML specialization on Coursera.,2024-06-14 10:11:06
+d3950f39-e234-465c-9f3c-83eac2b80271,ee814595-6d87-43aa-b869-c4eb2fed6eb3,9d0d5afb-bc7c-4445-bea5-df0361ede55c,How do you handle feature engineering for time-series data?,2023-11-11 13:17:52
+ece6c188-c5e5-4250-86a3-da0f03d72765,ee814595-6d87-43aa-b869-c4eb2fed6eb3,54e8a4ac-4e20-4c0b-b0b0-c7103e32d0f1,Just deployed my first ML model to production using FastAPI!,2024-06-19 23:10:15
+ee2ca7ac-42b0-4418-9081-0579b3e392ae,ee814595-6d87-43aa-b869-c4eb2fed6eb3,6686dbd7-daa1-4f42-b70f-865917173bd8,What GPU do you recommend for training large models?,2024-02-07 06:44:31
+635cf3ce-c40d-4053-a280-724ab18a0218,ee814595-6d87-43aa-b869-c4eb2fed6eb3,9d0d5afb-bc7c-4445-bea5-df0361ede55c,Has anyone tried fine-tuning BERT for classification tasks?,2024-04-11 04:49:17
+47e6410b-f341-4a03-b1ad-cebc5e2da916,ee814595-6d87-43aa-b869-c4eb2fed6eb3,fbec456a-410c-46d2-86d4-7ac18800a43a,What's the best approach for handling imbalanced datasets in ML?,2024-06-14 21:03:17
+ddbc6c58-6e95-4d54-8e5d-46eff5154a50,ee814595-6d87-43aa-b869-c4eb2fed6eb3,3b785c26-b57b-4679-bfea-87a43ebf6227,"I just implemented a CNN from scratch, happy to share my code!",2024-03-24 04:46:15
+a65f789f-23c1-4faf-9922-3d24aa887806,ee814595-6d87-43aa-b869-c4eb2fed6eb3,758f2c3e-0248-456c-855f-84cd1c1b723c,Can someone explain the difference between L1 and L2 regularization?,2024-09-28 10:58:32
+c8657495-9bb9-4784-ac07-4988ed831046,ee814595-6d87-43aa-b869-c4eb2fed6eb3,8ed0fb42-ca7b-499d-8bf3-5bd94f634263,Looking for study partners for the ML specialization on Coursera.,2024-12-09 02:37:37
+27707310-a226-40dc-8069-28555bfe42d1,ee814595-6d87-43aa-b869-c4eb2fed6eb3,ad385d7a-6475-4d77-919a-a61cde3c02a0,How do you handle feature engineering for time-series data?,2024-12-31 18:07:09
+fded5fa1-3516-45b7-ada6-e0909e965b41,ee814595-6d87-43aa-b869-c4eb2fed6eb3,56753753-04cc-4e96-827f-f5ddd05dff3c,Just deployed my first ML model to production using FastAPI!,2024-06-23 16:43:23
+85def202-a7a4-4baf-a0a7-5aa1e51febc4,ee814595-6d87-43aa-b869-c4eb2fed6eb3,d27d4c5f-2e6e-474e-ba8b-c45278e7740f,What GPU do you recommend for training large models?,2025-01-28 20:24:46
+978d9500-f13c-42c1-914c-d22261f094af,ee814595-6d87-43aa-b869-c4eb2fed6eb3,72d39723-f939-4f1e-a298-556e80256d37,Has anyone tried fine-tuning BERT for classification tasks?,2024-07-09 09:14:59
+a04f5fe2-c210-45e7-9681-4e10082e67e8,ee814595-6d87-43aa-b869-c4eb2fed6eb3,94ca8b64-c61f-41cc-a03b-ef5f45f270b6,What's the best approach for handling imbalanced datasets in ML?,2023-11-29 23:51:43
+ca095550-7dc4-4565-8121-014053760bd7,ee814595-6d87-43aa-b869-c4eb2fed6eb3,2ab07c07-426f-4a5b-963e-7eb7ecae8d8c,"I just implemented a CNN from scratch, happy to share my code!",2024-05-03 01:18:51
+0b42441f-c625-4adb-a0f9-1abde5a7a7be,ee814595-6d87-43aa-b869-c4eb2fed6eb3,40bf57d6-2e2e-4563-97d2-0aa33a68642f,Can someone explain the difference between L1 and L2 regularization?,2023-10-19 12:03:05
+f0df38a4-4621-4988-a67c-0776fed8662d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,f2405b57-d41a-4b82-9d31-407d110a80b1,Looking for study partners for the ML specialization on Coursera.,2024-06-09 02:08:01
+d62c2808-680d-40fb-a111-976730818bc3,ee814595-6d87-43aa-b869-c4eb2fed6eb3,75471908-6010-46cc-86d3-ad60f20ad182,How do you handle feature engineering for time-series data?,2023-07-28 03:36:51
+fcd7a6a8-60e4-4073-bd85-707b83b080ab,ee814595-6d87-43aa-b869-c4eb2fed6eb3,383ea93c-1e39-4c6b-8b90-35f91516e042,Just deployed my first ML model to production using FastAPI!,2024-02-05 03:02:05
+e7e4a4db-d002-4db6-a53f-867720d5eb52,ee814595-6d87-43aa-b869-c4eb2fed6eb3,60d8a42f-4bbe-481c-bf87-bf369ded1f1d,What GPU do you recommend for training large models?,2024-11-16 17:45:45
+445afe5b-0f6f-4c64-8d21-a016931a4f15,ee814595-6d87-43aa-b869-c4eb2fed6eb3,0e6b989d-4d36-4962-98c4-3ae843a6d021,Has anyone tried fine-tuning BERT for classification tasks?,2023-10-21 07:09:44
+cffaf011-2f1b-4639-ad78-732a7a469bd7,ee814595-6d87-43aa-b869-c4eb2fed6eb3,0727967f-2a8b-4239-b9f5-af79e5aa1fc0,What's the best approach for handling imbalanced datasets in ML?,2024-03-07 01:23:18
+ab2d5480-469b-45bc-a7d5-e53a0d99ae75,ee814595-6d87-43aa-b869-c4eb2fed6eb3,1e20120f-09b8-4fd6-ac4e-aeba03fee94b,"I just implemented a CNN from scratch, happy to share my code!",2024-01-28 22:22:02
+7aa68d59-b3fc-4414-bcdf-47a4f9c406b4,ee814595-6d87-43aa-b869-c4eb2fed6eb3,9d6949ea-c6ce-4a18-8dae-4f78b470679b,Can someone explain the difference between L1 and L2 regularization?,2024-05-19 06:44:26
+d4b4b687-f144-4925-ba59-0c844ae8230d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,d9a9466c-9baf-46e7-8be6-e49099f53cb0,Looking for study partners for the ML specialization on Coursera.,2023-12-16 07:05:30
+8e6b24c2-e67f-42fa-85e5-686b8caab6af,ee814595-6d87-43aa-b869-c4eb2fed6eb3,29cc7f3f-b79b-4a83-b15a-df8af838282f,How do you handle feature engineering for time-series data?,2023-09-23 13:32:46
+66acbb9b-64fc-4d43-a318-2bbbae49fa08,ee814595-6d87-43aa-b869-c4eb2fed6eb3,46e652db-8f7b-457e-b65a-14599032b1b7,Just deployed my first ML model to production using FastAPI!,2024-12-14 18:11:08
+82f6b067-7387-44b1-be30-926f3bb3e8af,ee814595-6d87-43aa-b869-c4eb2fed6eb3,5e66b423-84f6-49b9-ac61-34e55680514a,What GPU do you recommend for training large models?,2023-11-05 14:51:08
+4e880a2c-1c53-4467-a5cf-91f6ffb9de98,ee814595-6d87-43aa-b869-c4eb2fed6eb3,5e66b423-84f6-49b9-ac61-34e55680514a,Has anyone tried fine-tuning BERT for classification tasks?,2025-01-17 09:52:49
+7cbaf2a7-64fd-42a6-8435-87897d0c1687,ee814595-6d87-43aa-b869-c4eb2fed6eb3,7efe9c05-2f18-463c-917a-1d7e89e1be34,What's the best approach for handling imbalanced datasets in ML?,2024-08-13 05:57:08
+20c48c69-bb2a-48b4-a189-4ef84ddcc901,ee814595-6d87-43aa-b869-c4eb2fed6eb3,54e8a4ac-4e20-4c0b-b0b0-c7103e32d0f1,"I just implemented a CNN from scratch, happy to share my code!",2023-10-04 06:20:55
+61751f77-afa9-443c-afe7-d8090e59832d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,fe638a5d-1181-4919-8063-93d126278241,Can someone explain the difference between L1 and L2 regularization?,2024-06-09 20:57:51
+b33cb8e3-9c4b-4c70-86ec-9afa043eedf5,ee814595-6d87-43aa-b869-c4eb2fed6eb3,758f2c3e-0248-456c-855f-84cd1c1b723c,Looking for study partners for the ML specialization on Coursera.,2023-11-21 00:46:01
+526dfc96-c821-4d81-8fd9-bd327d748708,ee814595-6d87-43aa-b869-c4eb2fed6eb3,e43ccb96-7878-414d-8305-ce6e5187877c,How do you handle feature engineering for time-series data?,2023-08-09 14:21:50
+ad42da86-08fd-48c8-a3f4-8f9043e448c3,ee814595-6d87-43aa-b869-c4eb2fed6eb3,4db67350-81c5-471e-aa80-b640e8f734f7,Just deployed my first ML model to production using FastAPI!,2024-02-24 12:44:12
+9da78ccb-8092-4657-ae49-ce09fadbecf1,ee814595-6d87-43aa-b869-c4eb2fed6eb3,3b785c26-b57b-4679-bfea-87a43ebf6227,What GPU do you recommend for training large models?,2024-05-02 06:35:03
+38b189ec-e8b6-45cd-9c14-659f629b5366,ee814595-6d87-43aa-b869-c4eb2fed6eb3,7ff0cef8-20d4-4cc2-9c8c-46c24b298bf3,Has anyone tried fine-tuning BERT for classification tasks?,2024-04-14 03:32:32
+838e6ddf-b6ef-4158-8e17-02090b3f5c6a,ee814595-6d87-43aa-b869-c4eb2fed6eb3,fe263bc8-8837-437c-abad-ba9278bc9016,What's the best approach for handling imbalanced datasets in ML?,2023-07-05 14:37:19
+9f8b0f3b-bc1f-445c-b259-5d773d19a94d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,3b1edb75-dbc2-4c35-9d6f-81a74f950c27,"I just implemented a CNN from scratch, happy to share my code!",2025-01-19 22:08:39
+c714733c-52a1-4608-8378-026c4189f60d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,3fcf7817-357e-463d-9646-977a26b3c071,Can someone explain the difference between L1 and L2 regularization?,2023-12-09 08:14:49
+d0943fd6-87e7-43ef-8efc-b878401bbfb8,ee814595-6d87-43aa-b869-c4eb2fed6eb3,76385779-209f-4344-9ad6-f7406b7de35e,Looking for study partners for the ML specialization on Coursera.,2024-11-02 21:19:45
+7322473b-2309-444e-9427-a43bd28ad06f,ee814595-6d87-43aa-b869-c4eb2fed6eb3,18f4ea2a-7dd9-4bd2-bbc2-1ae25a3633a4,How do you handle feature engineering for time-series data?,2023-06-03 16:59:27
+9029178e-ae3c-41d0-bfa9-8620d509af41,ee814595-6d87-43aa-b869-c4eb2fed6eb3,439e6f9e-389f-48a6-99f7-52eb96494034,Just deployed my first ML model to production using FastAPI!,2024-10-27 10:05:45
+f7d00117-a9e5-43e5-9217-8603fb3ce77d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,f7d27b4c-b834-40f3-af1b-7168a2d810b7,What GPU do you recommend for training large models?,2025-02-01 21:16:19
+c473d88b-5ac3-472d-aea8-203283accfdd,ee814595-6d87-43aa-b869-c4eb2fed6eb3,da6372c9-4a13-4edb-929e-95c25d2973d0,Has anyone tried fine-tuning BERT for classification tasks?,2024-11-08 20:54:10
+1492160b-6603-4af8-ae3d-8ae6e3c59eb1,ee814595-6d87-43aa-b869-c4eb2fed6eb3,59bab3e3-0b0b-410a-b0c4-163ec52f7e96,What's the best approach for handling imbalanced datasets in ML?,2025-01-18 15:38:25
+ba27d659-a586-4023-bfcb-e6745ef40958,ee814595-6d87-43aa-b869-c4eb2fed6eb3,929ac22e-57ce-444f-8325-3efd1d34c16a,"I just implemented a CNN from scratch, happy to share my code!",2024-11-12 18:23:06
+244b21ba-5514-4e1a-a8cc-3090cdf93623,ee814595-6d87-43aa-b869-c4eb2fed6eb3,14cdfb78-ed6a-4b47-ab07-cb29dcfe8863,Can someone explain the difference between L1 and L2 regularization?,2024-07-02 21:31:44
+30c055b7-55d8-4c98-ae67-acab96b8c67a,ee814595-6d87-43aa-b869-c4eb2fed6eb3,dd14427d-1860-4e0e-beba-e5000b6591dd,Looking for study partners for the ML specialization on Coursera.,2024-06-12 00:55:38
+e11d01a2-03f9-4e1e-ac52-16891c2b2922,ee814595-6d87-43aa-b869-c4eb2fed6eb3,1fd8162d-c8cc-4efe-90bf-97eb50d731d3,How do you handle feature engineering for time-series data?,2023-08-01 20:50:59
+fc368f0d-1f2c-4073-8b97-1163e561459d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,e79bcbdb-3b71-4d85-b799-9b3851707932,Just deployed my first ML model to production using FastAPI!,2023-09-12 16:22:07
+904d4237-a7a5-4e03-9c12-58a3ab6983c8,ee814595-6d87-43aa-b869-c4eb2fed6eb3,9011c0c5-4518-4d49-8ece-27099a86cd44,What GPU do you recommend for training large models?,2024-01-13 17:25:24
+a7a0b739-9f26-4ce1-a645-81593207ceef,ee814595-6d87-43aa-b869-c4eb2fed6eb3,85d9d11f-1fe8-47bf-a809-1382669b062c,Has anyone tried fine-tuning BERT for classification tasks?,2024-07-12 15:45:44
+0c5f6701-2323-46f1-b655-09d6626388da,ee814595-6d87-43aa-b869-c4eb2fed6eb3,5a2ddd40-92e2-40b5-83fd-e282b9ec5717,What's the best approach for handling imbalanced datasets in ML?,2024-05-21 18:21:11
+09e11f81-a199-469b-ad83-fe0c31543a8d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,f266b759-e404-41c6-9099-2a396cc0ddde,"I just implemented a CNN from scratch, happy to share my code!",2024-02-09 12:36:40
+d567c8f1-180c-46e0-b511-be88b59a7ae5,ee814595-6d87-43aa-b869-c4eb2fed6eb3,5ec2e572-3031-4f95-8533-198a24b6e132,Can someone explain the difference between L1 and L2 regularization?,2024-06-05 03:05:39
+041f6955-2340-4985-b47e-110d65274ea8,ee814595-6d87-43aa-b869-c4eb2fed6eb3,c03e8827-7c02-4f9c-9648-6b87fa99303a,Looking for study partners for the ML specialization on Coursera.,2024-11-05 16:57:10
+3c9456a0-d808-4a75-b0b2-8bd99a2c9049,ee814595-6d87-43aa-b869-c4eb2fed6eb3,d3c7aacc-1d01-4891-a700-d140060af22b,How do you handle feature engineering for time-series data?,2025-01-26 16:34:26
+4d61f685-6cfa-4273-95ab-96bd7c5b8a26,ee814595-6d87-43aa-b869-c4eb2fed6eb3,b45458d3-105f-400e-9ade-0c72a7df51d6,Just deployed my first ML model to production using FastAPI!,2024-03-26 03:02:50
+6bf09ac2-584c-42bb-a845-adc64a834425,ee814595-6d87-43aa-b869-c4eb2fed6eb3,2951dd45-24b2-4b53-ba49-ce2fb0a51351,What GPU do you recommend for training large models?,2025-02-25 04:30:45
+1357d9a1-a4fe-4b76-90d8-c474d005293e,ee814595-6d87-43aa-b869-c4eb2fed6eb3,2ab07c07-426f-4a5b-963e-7eb7ecae8d8c,Has anyone tried fine-tuning BERT for classification tasks?,2024-10-30 17:42:14
+4f11cefd-5111-46cd-9a67-b2387c71572d,ee814595-6d87-43aa-b869-c4eb2fed6eb3,fce1e398-e48c-4910-a0cd-15d090558eb3,What's the best approach for handling imbalanced datasets in ML?,2023-10-27 14:12:04
+63d97319-7ce3-45db-b328-a1f8295407b6,ee814595-6d87-43aa-b869-c4eb2fed6eb3,1db60292-fe6f-4df3-9f98-af828fb632b4,"I just implemented a CNN from scratch, happy to share my code!",2024-01-24 18:13:01
+18889c57-ec57-4a92-84f3-240829cbbdc1,ee814595-6d87-43aa-b869-c4eb2fed6eb3,f266b759-e404-41c6-9099-2a396cc0ddde,Can someone explain the difference between L1 and L2 regularization?,2024-02-26 14:13:41
+4c0da01e-f043-445e-9b85-b17f7bbea500,ee814595-6d87-43aa-b869-c4eb2fed6eb3,0727967f-2a8b-4239-b9f5-af79e5aa1fc0,Looking for study partners for the ML specialization on Coursera.,2024-11-05 00:37:41
+c1c34817-2e1d-4d76-8ab3-a7b15d7f7c85,ee814595-6d87-43aa-b869-c4eb2fed6eb3,b45458d3-105f-400e-9ade-0c72a7df51d6,How do you handle feature engineering for time-series data?,2023-06-13 03:59:48
+97b07b54-78a7-4bbf-988c-e0f15f856b93,ee814595-6d87-43aa-b869-c4eb2fed6eb3,ca5ad695-196e-4aa2-86b1-87f4608371fc,Just deployed my first ML model to production using FastAPI!,2023-06-25 09:02:02
+f9bace58-3be3-4b68-b163-8ac0c272a8fe,ee814595-6d87-43aa-b869-c4eb2fed6eb3,ed3a2408-3d39-412d-8341-fabd86c64954,What GPU do you recommend for training large models?,2025-01-06 16:00:21
+1a289784-b775-4c00-9d43-64d5939fc067,ee814595-6d87-43aa-b869-c4eb2fed6eb3,776375f4-0d94-4d21-b408-9624d97d8631,Has anyone tried fine-tuning BERT for classification tasks?,2024-05-20 21:55:42
+ad00c410-5de9-40de-8855-f5a435daf434,ee814595-6d87-43aa-b869-c4eb2fed6eb3,ed3a2408-3d39-412d-8341-fabd86c64954,What's the best approach for handling imbalanced datasets in ML?,2024-10-28 19:13:21
+b10bc815-f66a-4fe1-915f-3cafc0194e86,ee814595-6d87-43aa-b869-c4eb2fed6eb3,439e6f9e-389f-48a6-99f7-52eb96494034,"I just implemented a CNN from scratch, happy to share my code!",2024-10-01 06:07:59
+6929d338-d5bf-4f1c-b70a-66bca5cf41d5,ee814595-6d87-43aa-b869-c4eb2fed6eb3,a9d5b5ae-e2ed-4d68-bc25-2f8f5ed5e0d8,Can someone explain the difference between L1 and L2 regularization?,2024-03-02 15:26:33
+094520dd-9d3e-40cb-856a-50ad94c24356,b02d744f-7a08-4680-890c-0f011c3a4440,6258bb6e-1405-4b14-b5f0-5fb84c009357,What's your go-to CSS framework in 2024?,2024-02-23 12:00:46
+aaf40de1-a26b-4d39-b311-ceadf9fa2c97,b02d744f-7a08-4680-890c-0f011c3a4440,3b826432-d234-4cd8-8174-6d87204f6450,"Just migrated from REST to GraphQL, huge improvement!",2024-02-09 20:55:23
+451fe889-55d7-40e0-a3d8-9f6e4e09b1cb,b02d744f-7a08-4680-890c-0f011c3a4440,a639fd05-a4c2-4266-b6f3-54a3319f0c91,Anyone using Tailwind CSS with React? Tips?,2023-07-11 08:20:40
+16aa6148-3a4f-4d24-9621-9f0e90f8b7a8,b02d744f-7a08-4680-890c-0f011c3a4440,9b6ee6a0-d5b9-4589-a510-610e4638fe67,How do you structure your Next.js projects?,2024-12-29 16:33:13
+34f620a3-714b-41b8-85cd-a224ba4a03c4,b02d744f-7a08-4680-890c-0f011c3a4440,a590a851-73ae-446d-812f-44536ec68f3f,Looking for feedback on my portfolio website.,2024-03-17 16:40:57
+c480b40b-9813-409f-9691-3a8199ead7a7,b02d744f-7a08-4680-890c-0f011c3a4440,e9cc3910-a9ec-4c3f-b4ba-9bd47a0adfb4,What's the best way to handle authentication in a SPA?,2024-02-02 21:40:46
+e51ba21b-bbcb-41dc-b911-d79c9454ab39,b02d744f-7a08-4680-890c-0f011c3a4440,f3232ebd-7b40-43cc-8d32-e06925178353,"Just learned about Web Components, they're amazing!",2024-03-30 11:10:35
+ecd3ab27-eff6-4672-82aa-29652b7e9b22,b02d744f-7a08-4680-890c-0f011c3a4440,dd6bdbea-8ea6-44f5-a7d1-6c4105eaa550,How do you optimize Core Web Vitals?,2023-12-07 16:58:04
+cdd6e034-d6d6-4902-b70d-3a300df0b119,b02d744f-7a08-4680-890c-0f011c3a4440,5d94fbf0-4cc6-473e-a782-f422740c53e1,What's your go-to CSS framework in 2024?,2024-09-09 23:51:24
+371c2ae9-318f-479e-b9ce-63a5da9ecd14,b02d744f-7a08-4680-890c-0f011c3a4440,d3c337e1-f842-4fdb-9d2e-4e5413760c72,"Just migrated from REST to GraphQL, huge improvement!",2024-11-01 08:13:48
+5f19fde1-6f51-425e-93ef-98ff4cb855e7,b02d744f-7a08-4680-890c-0f011c3a4440,71964234-fdb6-4db1-b770-bafb9c97d8dc,Anyone using Tailwind CSS with React? Tips?,2023-09-30 00:49:47
+8e735fcb-a4f1-4f5d-9b65-fe25b8387281,b02d744f-7a08-4680-890c-0f011c3a4440,9b6ee6a0-d5b9-4589-a510-610e4638fe67,How do you structure your Next.js projects?,2023-12-31 15:21:40
+113d570b-406a-4026-9050-40152ff95d77,b02d744f-7a08-4680-890c-0f011c3a4440,8f22442b-1506-4be0-95f9-4df32e838fdb,Looking for feedback on my portfolio website.,2024-12-23 18:45:04
+a49004a5-20cf-4de4-84ef-28f1ecea10b3,b02d744f-7a08-4680-890c-0f011c3a4440,4a8add5a-f273-4ace-8c49-d2c7c5eda43d,What's the best way to handle authentication in a SPA?,2024-02-07 00:38:30
+2e2f3790-99fd-4c49-9e6f-9d825db7d225,b02d744f-7a08-4680-890c-0f011c3a4440,b2afba2f-042f-4f3e-b52f-9e7465d4de4e,"Just learned about Web Components, they're amazing!",2024-08-22 03:00:28
+25d98348-6673-471f-a39c-63d14837e1c5,b02d744f-7a08-4680-890c-0f011c3a4440,9a8b2819-8ec0-4a31-ac41-fec001ca7aba,How do you optimize Core Web Vitals?,2024-08-05 20:38:05
+84a69c1b-4636-4785-bffe-a3e7ca420f51,b02d744f-7a08-4680-890c-0f011c3a4440,1f1835df-d297-4b4c-be61-ef986a8714a4,What's your go-to CSS framework in 2024?,2023-11-27 13:32:27
+5dcd126c-5bf5-4b8b-abfc-adbaf032b8cd,b02d744f-7a08-4680-890c-0f011c3a4440,6d1632d8-1f06-46b7-800c-d3c122b86a0e,"Just migrated from REST to GraphQL, huge improvement!",2024-10-07 05:03:34
+c16061d1-231b-4dd0-9923-5c862fd906e2,b02d744f-7a08-4680-890c-0f011c3a4440,bdcec96c-9144-4aaf-bee9-f77ba1948ed9,Anyone using Tailwind CSS with React? Tips?,2023-09-18 19:39:51
+3477f642-ec38-45cd-aee3-498fa2dba6ea,b02d744f-7a08-4680-890c-0f011c3a4440,435f556e-4d72-431a-a12a-625f6270b702,How do you structure your Next.js projects?,2024-11-12 07:00:28
+afe6f184-d576-46ae-9990-c99b6a3ab75c,b02d744f-7a08-4680-890c-0f011c3a4440,590b32d7-6193-46e2-8dfb-b792e12711ea,Looking for feedback on my portfolio website.,2025-01-06 01:28:18
+62748a8a-45ee-4792-a4bb-7fb2067cab15,b02d744f-7a08-4680-890c-0f011c3a4440,9b566426-7355-45d3-a9c2-f5e9c13096de,What's the best way to handle authentication in a SPA?,2024-12-03 21:09:45
+812ddc81-6570-4b1b-bb6b-6b3d2ab89ea5,b02d744f-7a08-4680-890c-0f011c3a4440,cac18f97-bf43-4160-833d-5af3ccbfcfe8,"Just learned about Web Components, they're amazing!",2025-02-28 07:07:59
+97b88328-c3b9-48c6-b882-ed79ad8227b6,b02d744f-7a08-4680-890c-0f011c3a4440,4bcb5fab-32ed-4206-a4f0-2b33dd5440d9,How do you optimize Core Web Vitals?,2023-09-09 06:56:11
+6d28efa9-7485-4b69-ba31-5dd98b635546,b02d744f-7a08-4680-890c-0f011c3a4440,0ab87842-e140-4d54-a5ca-b34d88d9db27,What's your go-to CSS framework in 2024?,2024-09-07 16:31:14
+226183ac-cd63-41da-afbe-4b8dbaeb59c1,b02d744f-7a08-4680-890c-0f011c3a4440,0d414211-22b6-4a92-8715-317103447ccb,"Just migrated from REST to GraphQL, huge improvement!",2025-01-10 20:39:40
+47fa558c-b3ea-4227-b398-9bf24efe9f4a,b02d744f-7a08-4680-890c-0f011c3a4440,7b10733a-5ebf-418a-973d-467d0a44c74b,Anyone using Tailwind CSS with React? Tips?,2024-06-29 04:37:38
+7935c532-8310-4ffb-a8bd-c05df37b114d,b02d744f-7a08-4680-890c-0f011c3a4440,f3232ebd-7b40-43cc-8d32-e06925178353,How do you structure your Next.js projects?,2024-08-06 11:05:35
+d9763fed-31dc-4b8c-8c0e-92050f19dcf3,b02d744f-7a08-4680-890c-0f011c3a4440,632a58b3-8d7a-4396-a2e8-2249b703411f,Looking for feedback on my portfolio website.,2023-06-01 16:15:48
+3250b4b3-b217-4039-9ee7-b8bbbb6d68fc,b02d744f-7a08-4680-890c-0f011c3a4440,a0864311-c1cd-4130-8f57-40d3fa7f7491,What's the best way to handle authentication in a SPA?,2024-09-06 10:12:27
+c0df3d79-794b-4ea1-96d6-e819d10acd65,b02d744f-7a08-4680-890c-0f011c3a4440,36e7a657-3669-45a2-abbf-0ba953d5f568,"Just learned about Web Components, they're amazing!",2025-01-23 01:45:23
+b8bf589e-be23-4eb1-8fdd-92a3bb46bcda,b02d744f-7a08-4680-890c-0f011c3a4440,fc03f3e1-abcf-4f85-92f6-6ed604dc4050,How do you optimize Core Web Vitals?,2023-11-21 01:21:46
+b9a182e1-d174-49cd-9cca-7f5fbbfd87e4,b02d744f-7a08-4680-890c-0f011c3a4440,320c41d2-e466-4d7d-8022-af7a1dfbd118,What's your go-to CSS framework in 2024?,2024-07-09 10:50:04
+dc5e3890-debf-4a86-a52e-0db32a25aea6,b02d744f-7a08-4680-890c-0f011c3a4440,70da0101-cb03-40ec-b044-5f7b1385944d,"Just migrated from REST to GraphQL, huge improvement!",2024-08-25 09:12:06
+9992f907-0aaa-407b-9a25-c54f11483213,b02d744f-7a08-4680-890c-0f011c3a4440,42793e3f-bfcd-4743-8928-1f9d32e547c1,Anyone using Tailwind CSS with React? Tips?,2023-08-23 19:11:20
+dc73708e-f2f6-4774-8f57-5d491385c3f6,b02d744f-7a08-4680-890c-0f011c3a4440,d9069a6b-f8b5-4790-a419-aa7dde1797e0,How do you structure your Next.js projects?,2025-02-28 09:27:12
+5055e4b3-3197-4b36-8a32-76be375c0c70,b02d744f-7a08-4680-890c-0f011c3a4440,4d2173d8-9e21-4240-96c9-1ff0d9d36cc6,Looking for feedback on my portfolio website.,2024-04-17 09:01:44
+74c472e1-7e37-4bf4-ba85-2e5e112aab49,b02d744f-7a08-4680-890c-0f011c3a4440,87d22479-cbec-40c0-9096-f03de51f42aa,What's the best way to handle authentication in a SPA?,2024-06-20 23:31:57
+be6866c3-2fb1-46a2-aa55-e3ccbc5f54fc,b02d744f-7a08-4680-890c-0f011c3a4440,2311d96a-c0b3-431d-9392-cbbb162c4b6b,"Just learned about Web Components, they're amazing!",2023-06-26 17:54:04
+f27c6103-8d7e-469f-8de0-e060c94f7aed,b02d744f-7a08-4680-890c-0f011c3a4440,2311d96a-c0b3-431d-9392-cbbb162c4b6b,How do you optimize Core Web Vitals?,2023-12-08 02:46:17
+68cea067-92ad-4133-807e-c1a853d84b4a,b02d744f-7a08-4680-890c-0f011c3a4440,435f556e-4d72-431a-a12a-625f6270b702,What's your go-to CSS framework in 2024?,2023-08-14 04:53:42
+f7a94e9a-e157-454b-9397-abd378ee28f2,b02d744f-7a08-4680-890c-0f011c3a4440,5427332d-060e-44e3-9fa1-8043d2e7682a,"Just migrated from REST to GraphQL, huge improvement!",2024-10-10 01:36:34
+3ec8cf2e-f49b-4f8a-9f92-0a0578864dfe,b02d744f-7a08-4680-890c-0f011c3a4440,3b4034be-9f50-411a-aaf5-d8247aef950e,Anyone using Tailwind CSS with React? Tips?,2023-09-20 13:20:17
+e92006c3-f588-4c0b-ba25-608a0a88f1dc,b02d744f-7a08-4680-890c-0f011c3a4440,f987f621-7cd4-4a64-bd37-807b32b3c5a0,How do you structure your Next.js projects?,2024-06-10 18:24:36
+05c65526-3bf5-40c7-a65c-b7c66f264133,b02d744f-7a08-4680-890c-0f011c3a4440,3fd015dd-b2aa-44ac-9130-b6eeae8e4ec3,Looking for feedback on my portfolio website.,2023-10-17 23:51:00
+9ca1ab7a-c22b-4f03-b3e6-47dbba17a179,b02d744f-7a08-4680-890c-0f011c3a4440,320c41d2-e466-4d7d-8022-af7a1dfbd118,What's the best way to handle authentication in a SPA?,2024-03-16 21:51:31
+bddb4ecd-3552-4bb4-af53-52a7cbb9ed71,b02d744f-7a08-4680-890c-0f011c3a4440,0225fff5-91de-4d93-acf3-cfbfd7948a09,"Just learned about Web Components, they're amazing!",2024-09-16 16:14:37
+4ca0113e-d07b-402b-adfa-346709b1c44d,b02d744f-7a08-4680-890c-0f011c3a4440,d9bba135-40df-4874-9476-54e2bf1af7c9,How do you optimize Core Web Vitals?,2024-07-20 16:23:15
+997236a7-4531-4e20-ae5f-77982d0a13d4,b02d744f-7a08-4680-890c-0f011c3a4440,a96fa5a4-6fa3-4e13-87d6-a41cc58261c8,What's your go-to CSS framework in 2024?,2024-04-15 23:48:19
+a271f487-07ae-42b9-8c36-74b94472c222,b02d744f-7a08-4680-890c-0f011c3a4440,35c1a31f-8389-4130-a783-e5cea4520239,"Just migrated from REST to GraphQL, huge improvement!",2024-04-29 12:46:22
+c033426f-8175-483c-9bbf-292a3c7e4e68,b02d744f-7a08-4680-890c-0f011c3a4440,a639fd05-a4c2-4266-b6f3-54a3319f0c91,Anyone using Tailwind CSS with React? Tips?,2024-03-11 08:21:39
+bfe859df-aa38-4a50-8288-4e797df7da6a,b02d744f-7a08-4680-890c-0f011c3a4440,d9069a6b-f8b5-4790-a419-aa7dde1797e0,How do you structure your Next.js projects?,2024-04-03 10:11:56
+04a74e35-1597-4927-b1c6-240748de18db,b02d744f-7a08-4680-890c-0f011c3a4440,5427332d-060e-44e3-9fa1-8043d2e7682a,Looking for feedback on my portfolio website.,2023-12-19 14:05:19
+363f3a85-d2ec-490b-bd8c-30bf2696449f,b02d744f-7a08-4680-890c-0f011c3a4440,42793e3f-bfcd-4743-8928-1f9d32e547c1,What's the best way to handle authentication in a SPA?,2024-01-22 12:18:27
+fd7ee69c-fa72-4891-ba0d-ebd916928e46,b02d744f-7a08-4680-890c-0f011c3a4440,22efdc0e-40fd-4cb7-ba50-fd1cb4d69813,"Just learned about Web Components, they're amazing!",2024-12-28 08:05:38
+093fcdbc-776c-4a69-9351-5b6ca378fd5c,b02d744f-7a08-4680-890c-0f011c3a4440,917b81de-c84a-41d1-a4f2-0782898c9640,How do you optimize Core Web Vitals?,2024-04-09 20:52:35
+861d2b82-df17-40a2-9605-8a2b540946c1,b02d744f-7a08-4680-890c-0f011c3a4440,2dd83fe1-cf5a-4f33-816f-dcb97505527a,What's your go-to CSS framework in 2024?,2024-06-23 22:38:32
+19cb0c0e-22a6-4d2e-8b91-68ba23722586,b02d744f-7a08-4680-890c-0f011c3a4440,0162915e-458a-4f79-8995-d76482b01ed5,"Just migrated from REST to GraphQL, huge improvement!",2024-02-11 11:48:44
+1e062513-0ab5-4fbd-b36c-ddc0ac5fadf7,b02d744f-7a08-4680-890c-0f011c3a4440,7d6e36f4-fc5f-420d-b1bf-3f795eeadca4,Anyone using Tailwind CSS with React? Tips?,2024-05-03 00:13:55
+59bed1f0-601c-4e46-9b9e-4952a8825d3a,b02d744f-7a08-4680-890c-0f011c3a4440,6291bcfe-f124-4865-b9ec-9c06168dd92b,How do you structure your Next.js projects?,2024-06-26 08:41:17
+1263d4d2-64d2-49d1-8ab4-82b1664b8c58,b02d744f-7a08-4680-890c-0f011c3a4440,a590a851-73ae-446d-812f-44536ec68f3f,Looking for feedback on my portfolio website.,2024-04-25 23:09:32
+03bc06cc-1bbe-4993-b568-afb94bc44c5d,b02d744f-7a08-4680-890c-0f011c3a4440,7c827423-2046-4c53-a26c-d209b76b94ae,What's the best way to handle authentication in a SPA?,2025-02-26 07:02:31
+1d639ab0-6e49-4877-92b1-ba81d641555e,b02d744f-7a08-4680-890c-0f011c3a4440,0162915e-458a-4f79-8995-d76482b01ed5,"Just learned about Web Components, they're amazing!",2023-11-27 01:19:35
+ffd42d52-0725-4c0a-a80f-a555f7cc38d5,b02d744f-7a08-4680-890c-0f011c3a4440,f3232ebd-7b40-43cc-8d32-e06925178353,How do you optimize Core Web Vitals?,2024-04-05 10:38:21
+baf9c7f7-4ea8-44d7-b726-396b9bb72613,b02d744f-7a08-4680-890c-0f011c3a4440,3fd015dd-b2aa-44ac-9130-b6eeae8e4ec3,What's your go-to CSS framework in 2024?,2023-08-11 04:00:31
+14dac61a-66c5-4056-97f0-f7993f7f1a20,b02d744f-7a08-4680-890c-0f011c3a4440,fe1ef174-1e5b-4cae-95e6-0120a1bc034d,"Just migrated from REST to GraphQL, huge improvement!",2024-08-23 17:20:54
+7de4f1c5-5ced-4043-8258-8ded6f07296d,3ea4e974-38ca-4289-ba14-0d83781bc501,3696bb54-585c-496c-b5f5-a59110c2b842,What Python libraries do you use most for data analysis?,2024-12-11 13:04:29
+b594affa-1406-4cbe-8ff1-437f2d8783f0,3ea4e974-38ca-4289-ba14-0d83781bc501,83ea1383-b5e6-4ee5-93b3-13e66d81fe0f,Just finished my first Django project!,2025-02-05 15:05:40
+32ee9e27-e2df-4cfb-a1a7-c151796ade86,3ea4e974-38ca-4289-ba14-0d83781bc501,d6f8b53e-217d-42fe-a1fd-2024fdf0b31c,Can someone explain decorators in simple terms?,2025-01-14 23:24:16
+970ce7b2-9f15-4186-a6da-fce87d10db9a,3ea4e974-38ca-4289-ba14-0d83781bc501,0f9e9dcf-15f5-45dd-bd44-b99a8245d32f,What's the difference between list comprehension and generator expressions?,2024-03-04 06:03:00
+25c0ce57-0e1a-4b6f-b96e-5327508b90d2,3ea4e974-38ca-4289-ba14-0d83781bc501,5872c4f2-53aa-467d-b2a2-9ad05fa64055,Tips for writing more Pythonic code?,2024-06-11 03:41:41
+26fe035a-8312-41e7-83c2-d66d09efe16f,3ea4e974-38ca-4289-ba14-0d83781bc501,00f2737e-9867-438f-bf96-27620a5eb1ff,How do you manage virtual environments?,2025-02-28 14:28:19
+ec9b906b-07b6-4f86-a058-e7cb029168f2,3ea4e974-38ca-4289-ba14-0d83781bc501,d9bba135-40df-4874-9476-54e2bf1af7c9,"Just discovered FastAPI, it's so much faster than Flask!",2024-01-30 00:16:29
+f5803119-9bcc-47f7-8251-0878e3f2c5e0,3ea4e974-38ca-4289-ba14-0d83781bc501,aa37e6ee-f510-491a-9de7-a1e6959ad033,What's your favorite Python IDE?,2025-02-18 09:57:39
+1882b633-b34d-4389-b96c-82c37859e938,3ea4e974-38ca-4289-ba14-0d83781bc501,4b53c725-3454-4791-bf0c-841c75ddbe18,What Python libraries do you use most for data analysis?,2024-04-20 17:48:01
+21467a08-b341-441e-8318-69b40c8f7ec6,3ea4e974-38ca-4289-ba14-0d83781bc501,07bd0374-83bd-44e5-b8fb-2bbaa9f6f55c,Just finished my first Django project!,2024-03-14 10:23:17
+bb242833-0a63-4ee5-8606-822975962062,3ea4e974-38ca-4289-ba14-0d83781bc501,9b2f067f-5fd9-4143-97ee-4c2bcf961404,Can someone explain decorators in simple terms?,2023-06-02 23:32:40
+520313a4-7ec9-4f58-a1a1-0d8721f6ec62,3ea4e974-38ca-4289-ba14-0d83781bc501,3856531d-e6c0-4c0d-bfab-6ce7c9681d11,What's the difference between list comprehension and generator expressions?,2024-09-30 09:45:58
+4db8b937-02cc-46af-80ba-efd54480228f,3ea4e974-38ca-4289-ba14-0d83781bc501,82d39c3a-8cd0-4d43-8079-38e135300732,Tips for writing more Pythonic code?,2024-01-22 16:22:46
+84bd5074-8d3e-4925-9838-6aaa8984d789,3ea4e974-38ca-4289-ba14-0d83781bc501,00f2737e-9867-438f-bf96-27620a5eb1ff,How do you manage virtual environments?,2023-12-09 12:13:46
+6d6740e6-296a-42d8-be81-cab0a9df2694,3ea4e974-38ca-4289-ba14-0d83781bc501,ef64cab5-d833-498c-87a3-14e5898d7184,"Just discovered FastAPI, it's so much faster than Flask!",2024-04-24 15:35:39
+9d9705f8-9a6d-4151-8de0-05892ea4fdc0,3ea4e974-38ca-4289-ba14-0d83781bc501,606b25cb-1310-4e75-a027-70b4a6c0e150,What's your favorite Python IDE?,2024-10-14 11:25:45
+cf2a7536-6b68-410f-ba8f-1dd0cbddf794,3ea4e974-38ca-4289-ba14-0d83781bc501,363748fb-f222-4ba6-bbe3-d293f24ce243,What Python libraries do you use most for data analysis?,2024-09-16 05:15:38
+c7632ca0-d799-43c9-89e6-47d2303b6d6c,3ea4e974-38ca-4289-ba14-0d83781bc501,69499bf2-840b-4b07-9be9-e693e7de471e,Just finished my first Django project!,2023-06-07 23:49:08
+c6e14d5d-5708-4934-a1eb-02c1fbd84b16,3ea4e974-38ca-4289-ba14-0d83781bc501,8696999f-9a9b-4721-a99b-a81519f86913,Can someone explain decorators in simple terms?,2025-02-02 20:46:17
+635f871e-96d9-43a9-b4ac-5951b29fefe9,3ea4e974-38ca-4289-ba14-0d83781bc501,b3582924-9ff6-4da1-848e-223a3c466a15,What's the difference between list comprehension and generator expressions?,2024-01-14 08:46:34
+8bb9ad86-ea8e-4d1c-bbd7-64b4a32aaf89,3ea4e974-38ca-4289-ba14-0d83781bc501,22efdc0e-40fd-4cb7-ba50-fd1cb4d69813,Tips for writing more Pythonic code?,2023-11-16 17:03:17
+8484080e-d8d9-4328-ba38-b703d5576c3c,3ea4e974-38ca-4289-ba14-0d83781bc501,3d2351f2-548f-49da-ad87-739d64d6d3e0,How do you manage virtual environments?,2023-09-05 02:02:26
+3263ae52-9c52-4ef1-8793-670d0c5fc686,3ea4e974-38ca-4289-ba14-0d83781bc501,40f1df41-286c-4207-9f1b-a1e9eb2514b7,"Just discovered FastAPI, it's so much faster than Flask!",2024-06-23 17:52:19
+8944f1fe-4674-453c-8ac4-f6538bbc3302,3ea4e974-38ca-4289-ba14-0d83781bc501,22efdc0e-40fd-4cb7-ba50-fd1cb4d69813,What's your favorite Python IDE?,2025-02-12 00:03:53
+0196db1a-d175-438d-8478-39e2707515ae,3ea4e974-38ca-4289-ba14-0d83781bc501,ca6add34-86bb-474d-86e2-a2befb73e042,What Python libraries do you use most for data analysis?,2023-09-02 20:22:51
+22225850-dc4f-423f-b37f-ef725098f38b,3ea4e974-38ca-4289-ba14-0d83781bc501,3696bb54-585c-496c-b5f5-a59110c2b842,Just finished my first Django project!,2023-08-15 03:08:08
+dd48d1a5-14ca-4955-969c-3159445e2ed3,3ea4e974-38ca-4289-ba14-0d83781bc501,28a6fc6a-b137-49cd-95e8-82e2b4746438,Can someone explain decorators in simple terms?,2025-01-14 19:41:00
+d657f89d-1beb-4811-a418-79ae3544d4ba,3ea4e974-38ca-4289-ba14-0d83781bc501,b5f4748e-5a49-4052-9d64-6ad75824796a,What's the difference between list comprehension and generator expressions?,2025-02-19 04:47:35
+c9c8d8f8-e0d4-40e3-b660-91bcf1a91267,3ea4e974-38ca-4289-ba14-0d83781bc501,2b321f57-71e3-4773-9f1d-76bba7c28bd5,Tips for writing more Pythonic code?,2023-09-03 05:04:40
+f701dd24-d2ca-4959-b4de-ed5de9587654,3ea4e974-38ca-4289-ba14-0d83781bc501,d0486c12-1d62-424c-bb6b-ca85f14dfc1e,How do you manage virtual environments?,2023-08-02 15:12:21
+f40fc152-7ac2-463a-90e7-d3b309cc77ab,3ea4e974-38ca-4289-ba14-0d83781bc501,a96fa5a4-6fa3-4e13-87d6-a41cc58261c8,"Just discovered FastAPI, it's so much faster than Flask!",2024-09-20 21:09:57
+22ebda7a-a894-4f2e-b89b-1f8dcd66ac38,3ea4e974-38ca-4289-ba14-0d83781bc501,15b817eb-9750-479e-a456-30131b9f9c5a,What's your favorite Python IDE?,2024-11-13 10:10:48
+40e30fa2-a041-4835-8c3d-5d078922e5de,3ea4e974-38ca-4289-ba14-0d83781bc501,7cba200d-892e-4403-a631-0e1e4f4c4dcd,What Python libraries do you use most for data analysis?,2024-10-27 15:22:59
+af4e591b-1744-4622-8928-77f6068b2a9e,3ea4e974-38ca-4289-ba14-0d83781bc501,8f3c39c4-0a2d-4e86-acf7-b6e5c2ce56b1,Just finished my first Django project!,2024-03-01 04:25:02
+72c8f123-1c22-49b6-9416-5a870bea2bec,3ea4e974-38ca-4289-ba14-0d83781bc501,b8804dbe-ff0b-40ab-8037-158b3301518a,Can someone explain decorators in simple terms?,2023-06-30 05:28:02
+200bb797-b505-40bf-86cb-580de89d80ba,3ea4e974-38ca-4289-ba14-0d83781bc501,f63e4ae5-6e48-449f-8965-20653bd9f0d1,What's the difference between list comprehension and generator expressions?,2023-09-21 22:33:08
+8bf1a9cc-e1ca-42bc-9d00-07700873b9cd,3ea4e974-38ca-4289-ba14-0d83781bc501,5df8f46d-da90-4c12-8af4-4c918ec0f256,Tips for writing more Pythonic code?,2023-07-01 10:53:08
+64e79ce4-9e2d-497c-ae55-86739811b70f,3ea4e974-38ca-4289-ba14-0d83781bc501,378d06ba-128f-4728-a098-88a6f6819391,How do you manage virtual environments?,2023-09-19 02:16:31
+87c6ed51-cf10-4175-952f-a9e9d36f88f5,3ea4e974-38ca-4289-ba14-0d83781bc501,9f7c0809-445c-4f13-a8fb-ddee1bccd64b,"Just discovered FastAPI, it's so much faster than Flask!",2024-01-19 20:01:15
+fdcff556-af6a-473d-9f2d-cb8d30a7f195,3ea4e974-38ca-4289-ba14-0d83781bc501,6ad4533f-01df-4e83-a038-668c9b2d59cb,What's your favorite Python IDE?,2024-06-14 04:14:45
+da2cb1e9-ecc8-4a1d-a14a-e82812feee2c,3ea4e974-38ca-4289-ba14-0d83781bc501,3d2351f2-548f-49da-ad87-739d64d6d3e0,What Python libraries do you use most for data analysis?,2024-02-25 21:28:50
+70f79c30-8d45-44cb-81c8-4227a269eb7b,3ea4e974-38ca-4289-ba14-0d83781bc501,d557e932-40b8-4231-8430-36aad24c6e38,Just finished my first Django project!,2023-09-12 16:05:04
+23bc53a4-fa70-4285-ad8f-8675cfa4fc06,3ea4e974-38ca-4289-ba14-0d83781bc501,2b321f57-71e3-4773-9f1d-76bba7c28bd5,Can someone explain decorators in simple terms?,2025-02-21 17:36:11
+8def4d25-92c1-4961-8e50-1b8f4cb414e1,3ea4e974-38ca-4289-ba14-0d83781bc501,40f1df41-286c-4207-9f1b-a1e9eb2514b7,What's the difference between list comprehension and generator expressions?,2024-03-08 04:02:01
+49a2f2c4-1de1-4fc4-84af-5291cc6b0248,3ea4e974-38ca-4289-ba14-0d83781bc501,b085f7d8-367f-4430-988c-65e189195d20,Tips for writing more Pythonic code?,2024-11-30 23:10:12
+8b97a14b-1c7f-49c8-b420-84ab6d607237,3ea4e974-38ca-4289-ba14-0d83781bc501,f63e4ae5-6e48-449f-8965-20653bd9f0d1,How do you manage virtual environments?,2024-06-19 04:24:50
+21a4b98a-40c2-44e2-9f0e-04f1a904f2fc,3ea4e974-38ca-4289-ba14-0d83781bc501,7894f79c-2a05-4099-8042-91ded44e065a,"Just discovered FastAPI, it's so much faster than Flask!",2023-07-22 22:21:38
+53ae9548-b84a-44a2-88fd-5f2664e6de4a,3ea4e974-38ca-4289-ba14-0d83781bc501,4fe30c86-3477-4c8a-8553-7d5c7ff080a5,What's your favorite Python IDE?,2024-10-08 04:32:02
+cfca2e24-8562-41f4-94e9-e1a7a82d20a4,3ea4e974-38ca-4289-ba14-0d83781bc501,5df8f46d-da90-4c12-8af4-4c918ec0f256,What Python libraries do you use most for data analysis?,2023-11-18 07:59:49
+5649699b-1834-45a4-b0b9-81ba47fc8b72,3ea4e974-38ca-4289-ba14-0d83781bc501,5d71a02d-5bdc-48e9-a926-bc691e7ed516,Just finished my first Django project!,2024-08-20 18:37:44
+db0676c9-7667-43a8-8a56-ef746fa4613e,3ea4e974-38ca-4289-ba14-0d83781bc501,f16b513d-b06d-49e4-8daa-7c83118034a1,Can someone explain decorators in simple terms?,2024-12-05 09:43:03
+edc10c09-60b9-4573-8395-2f1913995d59,3ea4e974-38ca-4289-ba14-0d83781bc501,1e2b105c-fdd2-4b47-902a-089ef802bf14,What's the difference between list comprehension and generator expressions?,2023-11-08 11:49:59
+d644c72b-9f23-4fbc-b6d3-dfccd7719ccc,3ea4e974-38ca-4289-ba14-0d83781bc501,9c5a5f19-0d4f-4d1a-8614-e52fe8aaa9f4,Tips for writing more Pythonic code?,2023-10-18 20:15:07
+aa8b9985-3c6b-4bd5-ba95-58ded6b8c3fe,3ea4e974-38ca-4289-ba14-0d83781bc501,edf064b5-0da7-428e-aa85-73831991a372,How do you manage virtual environments?,2024-08-05 05:06:35
+520523fd-c359-4500-9753-c7c9e5d90c45,3ea4e974-38ca-4289-ba14-0d83781bc501,de344dbb-7226-4f63-be89-541b559239d5,"Just discovered FastAPI, it's so much faster than Flask!",2024-05-31 17:39:54
+ef742134-5ec4-456c-9463-d0dd486dd83e,3ea4e974-38ca-4289-ba14-0d83781bc501,03216fa0-2a76-4385-afbd-00eac37d03a5,What's your favorite Python IDE?,2023-07-27 16:02:26
+bed3842d-fde1-47ce-a930-94e40236bf55,3ea4e974-38ca-4289-ba14-0d83781bc501,fd1cb89f-2a2e-4b1e-a53a-dbb2562428cd,What Python libraries do you use most for data analysis?,2023-09-03 03:02:06
+95a791c4-7c2b-47e8-8217-349f9561a0e1,3ea4e974-38ca-4289-ba14-0d83781bc501,0a658dd0-b3e9-4ab2-8c2b-ff728369014b,Just finished my first Django project!,2024-12-02 02:35:09
+f075c3b0-0ff1-4bbb-b060-79c443eb9941,3ea4e974-38ca-4289-ba14-0d83781bc501,ca696fe3-4115-4b0c-a7d7-3dfb334edaf2,Can someone explain decorators in simple terms?,2023-08-21 11:58:48
+13244f78-d3a7-40c2-ac54-1d01d9ba9910,3ea4e974-38ca-4289-ba14-0d83781bc501,9beaabb7-d4dd-4df2-9079-b9d68acc1e0b,What's the difference between list comprehension and generator expressions?,2023-11-23 01:51:31
+e8950f59-5acf-46c3-8ee5-efcd63447aa2,3ea4e974-38ca-4289-ba14-0d83781bc501,f20122c0-6842-4113-bbbb-1f1765f9d5d7,Tips for writing more Pythonic code?,2023-06-14 21:57:39
+d3b7e8fa-450b-4fd7-8de3-07bd4db93788,3ea4e974-38ca-4289-ba14-0d83781bc501,a8e2238d-f2a6-4460-bf51-b37fba097c42,How do you manage virtual environments?,2024-05-16 03:06:18
+66de5d02-c17a-4c66-b410-c2a23b8ec1f8,3ea4e974-38ca-4289-ba14-0d83781bc501,a0ac6319-51a5-44d0-aac7-a93c076d4ce8,"Just discovered FastAPI, it's so much faster than Flask!",2023-07-03 13:14:52
+586874f5-d4e6-4290-a059-9320d7021377,3ea4e974-38ca-4289-ba14-0d83781bc501,832af82d-a263-4287-8422-0566646e06ee,What's your favorite Python IDE?,2024-02-17 22:29:46
+93d966fd-448e-4de1-aa30-9b3a63086531,3ea4e974-38ca-4289-ba14-0d83781bc501,ef64cab5-d833-498c-87a3-14e5898d7184,What Python libraries do you use most for data analysis?,2024-06-21 19:03:58
+8d21fba7-95d7-4d61-9bc3-9ea22f06ef1e,3ea4e974-38ca-4289-ba14-0d83781bc501,3a911f55-e365-4987-9823-cb590a8f0cfb,Just finished my first Django project!,2024-02-28 22:52:17
+30a72b3b-cc73-4546-94e3-56e99d76f464,3ea4e974-38ca-4289-ba14-0d83781bc501,14c4a0b7-72c6-43e0-9235-957d1c5567f3,Can someone explain decorators in simple terms?,2024-03-22 14:21:23
+63c86f24-c6c3-4ec4-ab61-28d5c58928aa,3ea4e974-38ca-4289-ba14-0d83781bc501,9f5868cd-850e-4940-8994-1816af86dcc2,What's the difference between list comprehension and generator expressions?,2024-06-28 01:24:37
+669d4ed3-5644-448c-97b1-e4b37e27a063,3ea4e974-38ca-4289-ba14-0d83781bc501,b9dcdf41-2433-4d9b-8c5d-56009b59b74c,Tips for writing more Pythonic code?,2023-07-10 16:26:25
+0e744568-410b-4939-8356-0e82c3ce0475,3ea4e974-38ca-4289-ba14-0d83781bc501,1a9f34a1-cd70-4b75-a62b-f4e21f86478a,How do you manage virtual environments?,2024-04-05 15:37:52
+a76a97f8-29c6-40f8-ace8-bdefd94c410c,3ea4e974-38ca-4289-ba14-0d83781bc501,83ea1383-b5e6-4ee5-93b3-13e66d81fe0f,"Just discovered FastAPI, it's so much faster than Flask!",2024-08-20 13:38:13
+f4fb7299-0d16-4fff-bd97-6400b6763622,3ea4e974-38ca-4289-ba14-0d83781bc501,9a8b2819-8ec0-4a31-ac41-fec001ca7aba,What's your favorite Python IDE?,2023-07-02 19:53:07
+15201800-1c2c-4ee4-a73c-f42a704e7b37,3ea4e974-38ca-4289-ba14-0d83781bc501,89e78512-8c7f-4d93-a4cf-babf9f93c65f,What Python libraries do you use most for data analysis?,2023-06-17 23:33:24
+55162e0d-0f18-4615-a9e3-6b3c4ae33e40,3ea4e974-38ca-4289-ba14-0d83781bc501,fd1cb89f-2a2e-4b1e-a53a-dbb2562428cd,Just finished my first Django project!,2024-12-24 22:55:51
+a2f3c423-b1c9-41be-910c-589a3210d0cf,3ea4e974-38ca-4289-ba14-0d83781bc501,00573699-150a-4a12-8280-b40afbc744a1,Can someone explain decorators in simple terms?,2024-02-09 18:45:39
+04592221-16d6-4dd0-9f17-20ec68758ce2,3ea4e974-38ca-4289-ba14-0d83781bc501,c7e2710c-044b-4d5d-bb0a-796dc887fd4c,What's the difference between list comprehension and generator expressions?,2023-12-10 02:11:53
+9c096d92-04ea-4ec3-a9b2-d8b2a824446b,3ea4e974-38ca-4289-ba14-0d83781bc501,2d57101b-b9ff-4d50-9e7e-7776f38ca6c6,Tips for writing more Pythonic code?,2024-02-29 21:35:14

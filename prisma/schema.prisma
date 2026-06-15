@@ -1,0 +1,830 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id                    String              @id @default(uuid())
+  email                 String              @unique @db.VarChar(255)
+  password              String              @db.VarChar(255)
+  role                  Role                @default(STUDENT)
+  avatar                String?             @db.VarChar(500)
+  isVip                 Boolean             @default(false)
+  points                Int                 @default(0)
+  country               String?             @db.VarChar(100)
+  city                  String?             @db.VarChar(100)
+  phone                 String?             @db.VarChar(20)
+  address               String?             @db.VarChar(255)
+  state                 String?             @db.VarChar(100)
+  createdAt             DateTime            @default(now())
+  updatedAt             DateTime            @updatedAt
+  firstName             String              @db.VarChar(100)
+  lastName              String              @db.VarChar(100)
+  isInstructor          Boolean             @default(false)
+  isMentor              Boolean             @default(false)
+  isTutor               Boolean             @default(false)
+  bio                   String?             @db.VarChar(500)
+  field                 String?             @db.VarChar(100)
+  deviceToken           String?             @db.VarChar(500)
+  dob                   String?             @db.VarChar(100)
+  qualification         String?             @db.VarChar(255)
+  gender                String?             @db.VarChar(50)
+  experience            String?             @db.VarChar(100)
+  languages             String?             @db.VarChar(255)
+  subjects              String?             @db.VarChar(255)
+  prefOnline            String?             @db.VarChar(100)
+  prefOneToOne          String?             @db.VarChar(100)
+  prefGroupSession      String?             @db.VarChar(100)
+  prefHomeTutoring      String?             @db.VarChar(100)
+  certificates          Certificate[]
+  comments              Comment[]
+  coursesCreated        Course[]            @relation("InstructorCourses")
+  courses               Enrollment[]
+  following             Follow[]            @relation("UserFollowing")
+  followers             Follow[]            @relation("UserFollowers")
+  forumMembers          ForumMember[]
+  forumMessages         ForumMessage[]
+  mentorRatingsReceived MentorRating[]      @relation("MentorRatings")
+  mentorRatingsGiven    MentorRating[]      @relation("StudentRatings")
+  mentorshipsReceived   MentorshipRequest[] @relation("MentorRequests")
+  mentorshipsSent       MentorshipRequest[] @relation("StudentRequests")
+  messagesSent          Message[]
+  notifications         Notification[]
+  posts                 Post[]
+  activities            UserActivity[]
+  badges                UserBadge[]
+  interests             UserInterest[]
+  uploads               Upload[]
+  quizzesCreated        Quiz[]              @relation("InstructorQuizzes")
+  quizAttempts          UserQuizAttempt[]
+  labSubmissions        LabSubmission[]
+  videoComments         VideoComment[]
+  availability          Json?
+  scheduledSessions     ScheduledSession[]  @relation("UserSessions")
+  courseReviews         CourseReview[]
+  liveSessions          LiveSession[]       @relation("TutorLiveSessions")
+  mentorshipResponses   MentorshipResponse[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  // email already has @unique (implicit index)
+  @@index([role])                      // filter users by role (e.g. list all mentors)
+  @@index([isMentor])                  // ML service & mentor discovery
+  @@index([isTutor])                   // tutor discovery
+  @@index([isInstructor])              // instructor listings
+  @@index([field])                     // match educators by field of expertise
+  @@index([isVip])                     // VIP user queries
+  @@index([createdAt])                 // admin dashboards sorted by join date
+  @@index([role, isMentor])            // compound: find all active mentors by role
+  @@index([role, isInstructor])        // compound: find all instructors by role
+}
+
+model Upload {
+  id        String   @id @default(uuid())
+  userId    String
+  url       String
+  key       String
+  type      String
+  size      Int
+  mimeType  String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // fetch all uploads for a user
+  @@index([userId, type])              // fetch uploads by type per user (e.g. images only)
+  @@index([createdAt])                 // sort uploads chronologically
+}
+
+model Follow {
+  id          String   @id @default(uuid())
+  followerId  String
+  followingId String
+  createdAt   DateTime @default(now())
+  follower    User     @relation("UserFollowing", fields: [followerId], references: [id], onDelete: Cascade)
+  following   User     @relation("UserFollowers", fields: [followingId], references: [id], onDelete: Cascade)
+
+  @@unique([followerId, followingId])  // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([followerId])                // get everyone this user follows
+  @@index([followingId])               // get all followers of a user
+}
+
+model Badge {
+  id          String        @id @default(uuid())
+  type        BadgeType     @unique
+  name        String
+  description String
+  icon        String
+  category    BadgeCategory
+  requirement String
+  rarity      BadgeRarity   @default(COMMON)
+  xpReward    Int           @default(0)
+  createdAt   DateTime      @default(now())
+  metric      Int
+  users       UserBadge[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([category])                  // filter badges by category
+  @@index([rarity])                    // filter by rarity tier
+}
+
+model UserBadge {
+  id       String   @id @default(uuid())
+  userId   String
+  badgeId  String
+  earnedAt DateTime @default(now())
+  badge    Badge    @relation(fields: [badgeId], references: [id], onDelete: Cascade)
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, badgeId])          // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // get all badges for a user
+  @@index([badgeId])                   // get all users who earned a badge
+  @@index([earnedAt])                  // sort by when badge was earned
+}
+
+model Course {
+  id           String        @id @default(uuid())
+  title        String        @db.VarChar(200)
+  description  String?       @db.Text
+  image        String?       @db.VarChar(500)
+  price        Float         @default(0)
+  category     String?       @db.VarChar(100)
+  level        Level         @default(BEGINNER)
+  lessons      Int           @default(0)
+  hours        String?       @db.VarChar(50)
+  isPublished  Boolean       @default(false)
+  instructorId String
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  slug         String?       @unique @db.VarChar(255)
+  thumbnail    String?       @db.VarChar(500)
+  videoUrl     String?       @db.VarChar(500)
+  
+  // ── Bunny / Course System Fields ──────────────────────────────
+  structure     String?       @db.VarChar(50)
+  isFree        Boolean       @default(true)
+  status        String        @default("Draft")
+  videoId       String?       @db.VarChar(100)
+  videoEmbedUrl String?       @db.VarChar(500)
+  pdfUrl        String?       @db.VarChar(500)
+
+  certificates Certificate[]
+  instructor   User          @relation("InstructorCourses", fields: [instructorId], references: [id])
+  enrollments  Enrollment[]
+  quizzes      Quiz[]
+  
+  // ── Prerequisites & Drip ────────────────────────────────────────
+  prerequisiteId String?
+  prerequisite   Course?       @relation("CoursePrerequisites", fields: [prerequisiteId], references: [id])
+  dependents     Course[]      @relation("CoursePrerequisites")
+  modules        Module[]
+  reviews        CourseReview[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([instructorId])              // list all courses by an instructor
+  @@index([isPublished])               // fetch only published courses for catalog
+  @@index([category])                  // ML service: filter by category
+  @@index([level])                     // filter courses by difficulty
+  @@index([isPublished, category])     // compound: published courses in a category
+  @@index([isPublished, level])        // compound: published courses by level
+  @@index([isPublished, instructorId]) // compound: published courses per instructor
+  @@index([createdAt])                 // sort by newest courses
+  @@index([price])                     // filter by price range
+}
+
+model Enrollment {
+  id               String           @id @default(uuid())
+  userId           String
+  courseId         String
+  progress         Int              @default(0)
+  completedLessons Int              @default(0)
+  status           EnrollmentStatus @default(IN_PROGRESS)
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  completedAt      DateTime?
+  enrolledAt       DateTime         @default(now())
+  paidAt           DateTime?
+  amount           Float            @default(0)
+  course           Course           @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user             User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])         // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // get all courses a student is enrolled in
+  @@index([courseId])                  // get all students in a course
+  @@index([status])                    // filter by enrollment status
+  @@index([userId, status])            // compound: a student's in-progress courses
+}
+
+model Certificate {
+  id                String   @id @default(uuid())
+  userId            String
+  courseId          String
+  issuedAt          DateTime @default(now())
+  certificateNumber String?
+  course            Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])         // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // get all certificates for a user
+  @@index([courseId])                  // get all certificates issued for a course
+  @@index([issuedAt])                  // sort by issue date
+}
+
+model Post {
+  id            String    @id @default(uuid())
+  authorId      String
+  text          String    @db.VarChar(2000)
+  image         String?   @db.VarChar(500)
+  videoUrl      String?   @db.VarChar(500)
+  videoDuration String?   @db.VarChar(50)
+  type          PostType  @default(TEXT)
+  likes         Int       @default(0)
+  dislikes      Int       @default(0)
+  isPinned      Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  content       String?   @db.Text
+  imageUrl      String?   @db.VarChar(500)
+  comments      Comment[]
+  author        User      @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  tags          PostTag[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([authorId])                  // get all posts by a user
+  @@index([type])                      // filter feed by post type (image/video/text)
+  @@index([isPinned])                  // fetch pinned posts first
+  @@index([createdAt])                 // sort feed by newest
+  @@index([authorId, createdAt])       // compound: user's feed sorted by date
+  @@index([isPinned, createdAt])       // compound: pinned posts in date order
+}
+
+model PostTag {
+  id     String @id @default(uuid())
+  postId String
+  label  String
+  post   Post   @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([postId])                    // get all tags for a post
+  @@index([label])                     // search/filter posts by tag label
+}
+
+model Comment {
+  id        String   @id @default(uuid())
+  postId    String
+  authorId  String
+  text      String   @db.VarChar(1000)
+  createdAt DateTime @default(now())
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([postId])                    // get all comments on a post
+  @@index([authorId])                  // get all comments by a user
+  @@index([postId, createdAt])         // compound: comments on a post sorted by date
+}
+
+model Forum {
+  id          String         @id @default(uuid())
+  name        String?  @db.VarChar(100)
+  description String?  @db.VarChar(500)
+  createdAt   DateTime       @default(now())
+  adminId     String?
+  image       String?
+  isMuted     Boolean        @default(false)
+  firstName   String
+  lastName    String
+  members     ForumMember[]
+  messages    ForumMessage[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([adminId])                   // get all forums created by a user
+  @@index([isMuted])                   // filter out muted forums
+  @@index([createdAt])                 // sort forums by creation date
+}
+
+model ForumMember {
+  id       String          @id @default(uuid())
+  forumId  String
+  userId   String
+  role     ForumMemberRole @default(MEMBER)
+  joinedAt DateTime        @default(now())
+  forum    Forum           @relation(fields: [forumId], references: [id], onDelete: Cascade)
+  user     User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([forumId, userId])          // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([forumId])                   // get all members of a forum
+  @@index([userId])                    // get all forums a user belongs to
+  @@index([forumId, role])             // get admins/moderators of a forum
+}
+
+model ForumMessage {
+  id        String   @id @default(uuid())
+  forumId   String
+  senderId  String
+  text      String?  @db.VarChar(2000)
+  createdAt DateTime @default(now())
+  authorId  String?
+  content   String?  @db.Text
+  forum     Forum    @relation(fields: [forumId], references: [id], onDelete: Cascade)
+  sender    User     @relation(fields: [senderId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([forumId])                   // get all messages in a forum
+  @@index([senderId])                  // get all messages by a user
+  @@index([forumId, createdAt])        // compound: chat history sorted by time
+}
+
+model Message {
+  id         String   @id @default(uuid())
+  senderId   String
+  receiverId String
+  text       String   @db.VarChar(2000)
+  isRead     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  sender     User     @relation(fields: [senderId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([senderId])                  // get all messages sent by a user
+  @@index([receiverId])                // get all messages received by a user
+  @@index([senderId, receiverId])      // compound: full conversation between 2 users
+  @@index([receiverId, isRead])        // compound: unread messages for inbox
+  @@index([createdAt])                 // sort messages chronologically
+}
+
+model MentorshipRequest {
+  id             String           @id @default(uuid())
+  studentId      String
+  mentorId       String?
+  field          String           @db.VarChar(100)
+  topic          String           @db.VarChar(200)
+  level          Level            @default(BEGINNER)
+  sessionType    SessionType      @default(ONLINE)
+  sessionDate    DateTime?
+  duration       String?          @db.VarChar(50)
+  suggestedPrice Float?
+  status         MentorshipStatus @default(PENDING)
+  notes          String?          @db.VarChar(1000)
+  role           MentorshipRole   @default(MENTOR)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  message        String?          @db.VarChar(1000)
+  ratings        MentorRating[]
+  mentor         User?            @relation("MentorRequests", fields: [mentorId], references: [id])
+  student        User             @relation("StudentRequests", fields: [studentId], references: [id], onDelete: Cascade)
+
+  responses      MentorshipResponse[]
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([studentId])                 // get all requests made by a student
+  @@index([mentorId])                  // get all requests assigned to a mentor
+  @@index([status])                    // filter by PENDING, ACCEPTED, etc.
+  @@index([field])                     // filter requests by subject field
+  @@index([mentorId, status])          // compound: a mentor's pending requests
+  @@index([studentId, status])         // compound: a student's active sessions
+  @@index([createdAt])                 // sort requests by date
+}
+
+model MentorshipResponse {
+  id          String   @id @default(uuid())
+  requestId   String
+  mentorId    String
+  message     String?  @db.VarChar(1000)
+  createdAt   DateTime @default(now())
+
+  request     MentorshipRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  mentor      User              @relation(fields: [mentorId], references: [id], onDelete: Cascade)
+
+  @@unique([requestId, mentorId])
+  @@index([requestId])
+  @@index([mentorId])
+}
+
+model UserActivity {
+  id                String       @id @default(uuid())
+  userId            String
+  type              ActivityType
+  courseId          String?
+  mentorId          String?
+  field             String?
+  searchQuery       String?
+  watchDuration     Int?
+  completionPercent Int?
+  createdAt         DateTime     @default(now())
+  user              User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // get all activity for a user
+  @@index([type])                      // filter activity by type
+  @@index([userId, type])              // compound: ML training data — user's actions by type
+  @@index([userId, createdAt])         // compound: user's recent activity feed
+  @@index([courseId])                  // get all activity related to a course
+  @@index([mentorId])                  // get all activity related to a mentor
+  @@index([createdAt])                 // time-based ML retraining queries
+}
+
+model UserInterest {
+  id        String   @id @default(uuid())
+  userId    String
+  field     String
+  weight    Float    @default(1.0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, field])            // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([userId])                    // get all interests for a user
+  @@index([field])                     // find all users interested in a field
+  @@index([userId, weight])            // compound: top-weighted interests for ML recommendations
+}
+
+model MentorRating {
+  id        String             @id @default(uuid())
+  mentorId  String
+  studentId String
+  rating    Float
+  review    String?  @db.VarChar(1000)
+  field     String?  @db.VarChar(100)
+  createdAt DateTime           @default(now())
+  requestId String?
+  mentor    User               @relation("MentorRatings", fields: [mentorId], references: [id], onDelete: Cascade)
+  request   MentorshipRequest? @relation(fields: [requestId], references: [id])
+  student   User               @relation("StudentRatings", fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@unique([mentorId, studentId])      // already indexed by unique constraint
+  // ── Indexes ─────────────────────────────────────────────────────
+  @@index([mentorId])                  // get all ratings for a mentor
+  @@index([studentId])                 // get all ratings given by a student
+  @@index([rating])                    // sort/filter by rating score
+  @@index([mentorId, rating])          // compound: ML cold-start — top rated mentors
+  @@index([requestId])                 // look up rating by mentorship request
+}
+
+model Notification {
+  id        String           @id @default(uuid())
+  userId    String
+  title     String           @db.VarChar(150)
+  message   String           @db.VarChar(500)
+  isRead    Boolean          @default(false)
+  type      NotificationType @default(SYSTEM)
+  relatedId String?
+  createdAt DateTime         @default(now())
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([type])                      // filter by notification type
+}
+
+// ── Quiz & Assignments ──────────────────────────────────────────────────
+
+model Quiz {
+  id           String        @id @default(uuid())
+  title        String        @db.VarChar(200)
+  description  String?       @db.VarChar(500)
+  courseId     String
+  instructorId String
+  passingScore Int           @default(70)
+  timeLimit    Int?          // in minutes
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  course       Course        @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  instructor   User          @relation("InstructorQuizzes", fields: [instructorId], references: [id])
+  questions    Question[]
+  attempts     UserQuizAttempt[]
+  
+  // Unlocks a specific module when passed
+  unlockedModule Module?      @relation("ModulePrerequisite")
+
+  @@index([courseId])
+  @@index([instructorId])
+}
+
+model Question {
+  id        String       @id @default(uuid())
+  quizId    String
+  text      String       @db.Text
+  type      QuestionType @default(MULTIPLE_CHOICE)
+  points    Int          @default(1)
+  order     Int          @default(0)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+
+  quiz      Quiz         @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  options   Option[]
+  responses UserQuizResponse[]
+
+  @@index([quizId])
+}
+
+model Option {
+  id         String   @id @default(uuid())
+  questionId String
+  text       String   @db.VarChar(500)
+  isCorrect  Boolean  @default(false)
+
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  responses  UserQuizResponse[]
+
+  @@index([questionId])
+}
+
+model UserQuizAttempt {
+  id          String        @id @default(uuid())
+  userId      String
+  quizId      String
+  score       Int           @default(0)
+  isPassed    Boolean       @default(false)
+  startedAt   DateTime      @default(now())
+  completedAt DateTime?
+  status      AttemptStatus @default(IN_PROGRESS)
+
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  quiz        Quiz          @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  responses   UserQuizResponse[]
+
+  @@index([userId])
+  @@index([quizId])
+  @@index([userId, status])
+}
+
+model UserQuizResponse {
+  id         String   @id @default(uuid())
+  attemptId  String
+  questionId String
+  optionId   String?  // For Multiple Choice
+  answerText String?  @db.Text // For Fill-in-the-blank or Essay
+  isCorrect  Boolean? // Null for Essays until graded
+  points     Int      @default(0)
+  feedback   String?  @db.VarChar(500)
+
+  attempt    UserQuizAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question   Question        @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  option     Option?         @relation(fields: [optionId], references: [id])
+
+  @@index([attemptId])
+  @@index([questionId])
+}
+
+// ── Curriculum & Coding Labs ───────────────────────────────────────────
+
+model Module {
+  id                 String   @id @default(uuid())
+  title              String   @db.VarChar(200)
+  order              Int      @default(0)
+  courseId           String
+  prerequisiteQuizId String?  @unique // Must pass this quiz to unlock this module
+
+  // ── Bunny / Course System Fields ──────────────────────────────
+  description        String?  @db.Text
+  status             String   @default("Draft")
+  videoId            String?  @db.VarChar(100)
+  videoEmbedUrl      String?  @db.VarChar(500)
+  thumbnailUrl       String?  @db.VarChar(500)
+  pdfUrl             String?  @db.VarChar(500)
+
+  course             Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  prerequisiteQuiz   Quiz?    @relation("ModulePrerequisite", fields: [prerequisiteQuizId], references: [id])
+  lessons            Lesson[]
+  labs               CodingLab[]
+
+  @@index([courseId])
+}
+
+model Lesson {
+  id          String   @id @default(uuid())
+  title       String   @db.VarChar(200)
+  content     String?  @db.Text
+  videoUrl    String?  @db.VarChar(500)
+  duration    Int?     // in seconds
+  order       Int      @default(0)
+  moduleId    String
+
+  module      Module   @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  comments    VideoComment[]
+
+  @@index([moduleId])
+}
+
+model CodingLab {
+  id           String          @id @default(uuid())
+  title        String          @db.VarChar(200)
+  description  String?         @db.Text
+  language     String          @db.VarChar(50) // python, javascript, etc.
+  initialCode  String?         @db.Text
+  testCases    Json?           // Array of { input, expectedOutput, isHidden }
+  moduleId     String
+  
+  module       Module          @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  submissions  LabSubmission[]
+
+  @@index([moduleId])
+}
+
+model LabSubmission {
+  id          String   @id @default(uuid())
+  userId      String
+  labId       String
+  code        String   @db.Text
+  result      Json?    // Stores output, errors, and test pass/fail
+  isPassed    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lab         CodingLab @relation(fields: [labId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([labId])
+}
+
+model VideoComment {
+  id        String   @id @default(uuid())
+  lessonId  String
+  authorId  String
+  text      String   @db.VarChar(1000)
+  timestamp Int?     // seconds into the video
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  lesson    Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@index([lessonId])
+  @@index([authorId])
+  @@index([lessonId, timestamp]) // Optimized for marker display on video seekbar
+}
+
+model ScheduledSession {
+  id        String   @id @default(uuid())
+  userId    String
+  dateTime  String   // e.g., "20 May 2024, 10:00 AM"
+  student   String   // student name
+  subject   String
+  type      String   // e.g., "One to One", "Group", "Home Tutoring"
+  duration  String   // e.g., "1 Hour"
+  status    String   // Confirmed, Pending, Cancelled
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation("UserSessions", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model LiveSession {
+  id            String   @id @default(uuid())
+  tutorId       String
+  title         String   @db.VarChar(200)
+  description   String?  @db.VarChar(1000)
+  scheduledTime DateTime?
+  duration      String   @default("60")
+  maxStudents   Int      @default(50)
+  isInstant     Boolean  @default(false)
+  link          String   @db.VarChar(500)
+  status        String   @default("Scheduled") // Scheduled, Live, Ended
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  
+  tutor         User     @relation("TutorLiveSessions", fields: [tutorId], references: [id], onDelete: Cascade)
+
+  @@index([tutorId])
+  @@index([status])
+}
+
+model CourseReview {
+  id        String   @id @default(uuid())
+  courseId  String
+  userId    String
+  rating    Int      @default(5)
+  comment   String?  @db.VarChar(1000)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId]) // One review per user per course
+  @@index([courseId])
+  @@index([userId])
+}
+
+// ── Enums ──────────────────────────────────────────────────────────────────
+
+enum Role {
+  STUDENT
+  MENTOR
+  TUTOR
+  INSTRUCTOR
+  ADMIN
+}
+
+enum NotificationType {
+  COURSE_RECOMMENDATION
+  MENTOR_RECOMMENDATION
+  SYSTEM
+}
+
+enum Level {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum PostType {
+  IMAGE
+  VIDEO
+  TEXT
+}
+
+enum EnrollmentStatus {
+  IN_PROGRESS
+  COMPLETED
+  SAVED
+  ACTIVE
+  DROPPED
+}
+
+enum SessionType {
+  ONLINE
+  PHYSICAL
+  HYBRID
+}
+
+enum MentorshipStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+  COMPLETED
+}
+
+enum MentorshipRole {
+  MENTOR
+  TUTOR
+}
+
+enum ForumMemberRole {
+  MEMBER
+  ADMIN
+  MODERATOR
+}
+
+enum ActivityType {
+  WATCHED_VIDEO
+  COMPLETED_LESSON
+  ENROLLED_COURSE
+  SEARCHED
+  LIKED_POST
+  REQUESTED_MENTOR
+  VIEWED_PROFILE
+  RATED_SESSION
+}
+
+enum BadgeType {
+  ENROLLED_STARTER
+  COURSE_COMPLETER
+  TOP_LEARNER
+  COURSE_CREATOR
+  MENTOR_BRONZE
+  MENTOR_SILVER
+  MENTOR_GOLD
+  FOLLOWER_BRONZE
+  FOLLOWER_SILVER
+  FOLLOWER_GOLD
+  ACTIVITY_STREAK
+  FIRST_POST
+  COMMUNITY_HELPER
+  REVIEW_WRITER
+}
+
+enum BadgeCategory {
+  LEARNING
+  TEACHING
+  SOCIAL
+  ACHIEVEMENT
+  COMMUNITY
+}
+
+enum BadgeRarity {
+  COMMON
+  UNCOMMON
+  RARE
+  EPIC
+  LEGENDARY
+}
+
+enum QuestionType {
+  MULTIPLE_CHOICE
+  FILL_IN_THE_BLANK
+  ESSAY
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  COMPLETED
+}
